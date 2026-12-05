@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MyBlock</title>
+
+    <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <div class="logo-icon">M</div>
+                <h1>MyBlock</h1>
+            </div>
+
+            <span class="version">v1.0.0</span>
+        </header>
+
+        <!-- Protection Toggle -->
+        <section class="protection-card">
+
+            <div class="protection-info">
+                <div class="status-indicator" id="statusIndicator"></div>
+
+                <div>
+                    <h2 id="protectionTitle">Protection Active</h2>
+                    <p id="protectionSubtitle">Your browser is protected</p>
+                </div>
+            </div>
+
+            <label class="switch">
+                <input type="checkbox" id="protectionToggle" checked>
+                <span class="slider"></span>
+            </label>
+
+        </section>
+
+        <!-- Statistics -->
+        <section class="stats-card">
+
+            <p class="stats-label">TOTAL REQUESTS BLOCKED</p>
+
+            <h2 id="blockedCount">0</h2>
+
+            <p class="stats-description">
+                Unwanted network requests prevented
+            </p>
+
+        </section>
+
+        <!-- Custom Blocking Rules -->
+        <section class="custom-rules-card">
+
+            <div class="section-heading">
+                <h2>Custom Blocking Rules</h2>
+                <p>Block websites of your choice</p>
+            </div>
+
+            <div class="rule-input-group">
+
+                <input
+                    type="text"
+                    id="customDomainInput"
+                    placeholder="Enter domain (e.g. example.com)"
+                    autocomplete="off"
+                >
+
+                <button id="addRuleButton" type="button">
+                    Add Rule
+                </button>
+
+            </div>
+
+            <p id="ruleMessage" class="rule-message"></p>
+
+            <div class="rules-container">
+
+                <h3>Your Blocked Domains</h3>
+
+                <ul id="customRulesList">
+                    <li class="empty-rules">
+                        No custom rules added yet.
+                    </li>
+                </ul>
+
+            </div>
+
+        </section>
+
+        <!-- Features -->
+        <section class="features">
+
+            <div class="feature-item">
+                <span class="feature-icon">🛡</span>
+
+                <div>
+                    <h3>Ad Blocking</h3>
+                    <p>Block unwanted advertisements</p>
+                </div>
+
+                <span class="feature-status">Active</span>
+            </div>
+
+            <div class="feature-item">
+                <span class="feature-icon">🔒</span>
+
+                <div>
+                    <h3>Privacy Protection</h3>
+                    <p>Reduce unwanted tracking</p>
+                </div>
+
+                <span class="feature-status">Active</span>
+            </div>
+
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>MyBlock © 2026</p>
+            <span>Built for a safer browsing experience</span>
+        </footer>
+
+    </div>
+
+    <script src="popup.js"></script>
+
+</body>
+</html>

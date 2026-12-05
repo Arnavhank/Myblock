@@ -1,0 +1,31 @@
+{
+    "manifest_version": 3,
+    "name": "MyBlock",
+    "version": "1.0.0",
+    "description": "A lightweight Chrome extension that blocks unwanted network requests.",
+    "permissions": [
+      "declarativeNetRequest",
+      "declarativeNetRequestFeedback",
+      "storage"
+    ],
+      "background": {
+    "service_worker": "background/static_worker.js",
+    "type": "module"
+    },
+    
+    
+    "declarative_net_request": {
+    "rule_resources": [
+        {
+            "id": "ruleset_1",
+            "enabled": true,
+            "path": "rules/static_rules.json"
+        }
+    ]
+  },
+    "action": {
+      "default_title": "MyBlock",
+      "default_popup": "popup/popup.html"
+    }
+  }
+  

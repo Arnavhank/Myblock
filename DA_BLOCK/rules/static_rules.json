@@ -1,0 +1,57 @@
+[
+    {
+      "id": 1,
+      "priority": 1,
+      "action": {
+        "type": "block"
+      },
+      "condition": {
+        "urlFilter": "||googlesyndication.com^",
+        "resourceTypes": ["script", "xmlhttprequest", "sub_frame", "image", "ping"]
+      }
+    },
+    {
+      "id": 2,
+      "priority": 1,
+      "action": {
+        "type": "block"
+      },
+      "condition": {
+        "urlFilter": "||analytics.google.com^",
+        "resourceTypes": ["script", "xmlhttprequest", "ping", "sub_frame"]
+      }
+    },
+    {
+      "id": 3,
+      "priority": 1,
+      "action": {
+        "type": "block"
+      },
+      "condition": {
+        "urlFilter": "*adsbygoogle*",
+        "resourceTypes": ["script", "xmlhttprequest"]
+      }
+    },
+    {
+      "id": 4,
+      "priority": 1,
+      "action": {
+        "type": "block"
+      },
+      "condition": {
+        "urlFilter": "*show_ads_impl_fy*",
+        "resourceTypes": ["script"]
+      }
+    },
+    {
+      "id": 5,
+      "priority": 1,
+      "action": {
+        "type": "block"
+      },
+      "condition": {
+        "urlFilter": "*ads?client=ca-pub-*",
+        "resourceTypes": ["sub_frame", "xmlhttprequest", "script"]
+      }
+    }
+  ]
